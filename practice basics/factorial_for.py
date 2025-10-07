@@ -1,0 +1,7 @@
+x=int(input("Enter any no:"))
+
+fact=1
+print("factorial is:")
+for i in range(x,0,-1):
+    fact=fact*i
+print(fact) 
